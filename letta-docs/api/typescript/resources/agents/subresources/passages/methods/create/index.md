@@ -36,7 +36,7 @@ Insert a memory into an agent's archival memory store.
 
 ### Returns
 
-- `PassageCreateResponse = Array<Passage>`
+- `PassageCreateResponse = Array<PassageCreateResponseItem>`
 
   - `embedding: Array<number> | null`
 

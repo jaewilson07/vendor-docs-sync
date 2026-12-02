@@ -700,7 +700,7 @@ Detach a core memory block from an agent.
 
       The timestamp when the source was last updated.
 
-    - `vector_db_provider: optional VectorDBProvider`
+    - `vector_db_provider: optional "native" or "tpuf" or "pinecone"`
 
       The vector database provider used for this source's passages
 

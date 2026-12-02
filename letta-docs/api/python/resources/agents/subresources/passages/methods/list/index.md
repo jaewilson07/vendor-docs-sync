@@ -42,7 +42,7 @@ Retrieve the memories in an agent's archival memory store (paginated query).
 
 ### Returns
 
-- `List[Passage]`
+- `List[PassageListResponseItem]`
 
   - `embedding: Optional[List[float]]`
 

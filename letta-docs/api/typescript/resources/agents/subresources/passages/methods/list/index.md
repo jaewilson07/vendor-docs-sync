@@ -44,7 +44,7 @@ Retrieve the memories in an agent's archival memory store (paginated query).
 
 ### Returns
 
-- `PassageListResponse = Array<Passage>`
+- `PassageListResponse = Array<PassageListResponseItem>`
 
   - `embedding: Array<number> | null`
 

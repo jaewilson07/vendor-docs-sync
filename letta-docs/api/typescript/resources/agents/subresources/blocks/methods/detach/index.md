@@ -704,7 +704,7 @@ Detach a core memory block from an agent.
 
       The timestamp when the source was last updated.
 
-    - `vector_db_provider?: VectorDBProvider`
+    - `vector_db_provider?: "native" | "tpuf" | "pinecone"`
 
       The vector database provider used for this source's passages
 

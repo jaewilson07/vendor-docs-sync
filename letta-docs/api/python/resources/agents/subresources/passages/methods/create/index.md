@@ -34,7 +34,7 @@ Insert a memory into an agent's archival memory store.
 
 ### Returns
 
-- `List[Passage]`
+- `List[PassageCreateResponseItem]`
 
   - `embedding: Optional[List[float]]`
 

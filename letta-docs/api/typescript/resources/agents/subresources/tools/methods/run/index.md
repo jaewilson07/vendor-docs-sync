@@ -719,7 +719,7 @@ state and environment variables for execution context.
 
         The timestamp when the source was last updated.
 
-      - `vector_db_provider?: VectorDBProvider`
+      - `vector_db_provider?: "native" | "tpuf" | "pinecone"`
 
         The vector database provider used for this source's passages
 

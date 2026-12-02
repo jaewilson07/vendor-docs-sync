@@ -24,10 +24,6 @@ applies_to:
 
 - [Delete](/api/resources/agents/methods/delete/index.md)
 
-- [Export File](/api/resources/agents/methods/export_file/index.md)
-
-- [Import File](/api/resources/agents/methods/import_file/index.md)
-
 - [Recompile](/api/resources/agents/methods/recompile/index.md)
 
 - [Messages](/api/resources/agents/subresources/messages/index.md)
@@ -39,8 +35,6 @@ applies_to:
   - [Stream](/api/resources/agents/subresources/messages/methods/stream/index.md)
 
   - [Cancel](/api/resources/agents/subresources/messages/methods/cancel/index.md)
-
-  - [Create Async](/api/resources/agents/subresources/messages/methods/create_async/index.md)
 
   - [Reset](/api/resources/agents/subresources/messages/methods/reset/index.md)
 
@@ -76,33 +70,7 @@ applies_to:
 
   - [Detach](/api/resources/agents/subresources/tools/methods/detach/index.md)
 
-  - [Update Approval](/api/resources/agents/subresources/tools/methods/update_approval/index.md)
-
   - [Run](/api/resources/agents/subresources/tools/methods/run/index.md)
-
-- [Folders](/api/resources/agents/subresources/folders/index.md)
-
-  - [Attach](/api/resources/agents/subresources/folders/methods/attach/index.md)
-
-  - [Detach](/api/resources/agents/subresources/folders/methods/detach/index.md)
-
-  - [List](/api/resources/agents/subresources/folders/methods/list/index.md)
-
-- [Files](/api/resources/agents/subresources/files/index.md)
-
-  - [Close All](/api/resources/agents/subresources/files/methods/close_all/index.md)
-
-  - [Open](/api/resources/agents/subresources/files/methods/open/index.md)
-
-  - [Close](/api/resources/agents/subresources/files/methods/close/index.md)
-
-  - [List](/api/resources/agents/subresources/files/methods/list/index.md)
-
-- [Archives](/api/resources/agents/subresources/archives/index.md)
-
-  - [Attach](/api/resources/agents/subresources/archives/methods/attach/index.md)
-
-  - [Detach](/api/resources/agents/subresources/archives/methods/detach/index.md)
 
 - [Passages](/api/resources/agents/subresources/passages/index.md)
 
@@ -111,14 +79,6 @@ applies_to:
   - [Create](/api/resources/agents/subresources/passages/methods/create/index.md)
 
   - [Delete](/api/resources/agents/subresources/passages/methods/delete/index.md)
-
-  - [Search](/api/resources/agents/subresources/passages/methods/search/index.md)
-
-- [Identities](/api/resources/agents/subresources/identities/index.md)
-
-  - [Attach](/api/resources/agents/subresources/identities/methods/attach/index.md)
-
-  - [Detach](/api/resources/agents/subresources/identities/methods/detach/index.md)
 
 ## [Tools](/api/resources/tools/index.md)
 
@@ -151,52 +111,6 @@ applies_to:
 - [Agents](/api/resources/blocks/subresources/agents/index.md)
 
   - [List](/api/resources/blocks/subresources/agents/methods/list/index.md)
-
-## [Archives](/api/resources/archives/index.md)
-
-- [Create](/api/resources/archives/methods/create/index.md)
-
-- [List](/api/resources/archives/methods/list/index.md)
-
-- [Update](/api/resources/archives/methods/update/index.md)
-
-- [Retrieve](/api/resources/archives/methods/retrieve/index.md)
-
-- [Delete](/api/resources/archives/methods/delete/index.md)
-
-- [Passages](/api/resources/archives/subresources/passages/index.md)
-
-  - [Create](/api/resources/archives/subresources/passages/methods/create/index.md)
-
-  - [Create Many](/api/resources/archives/subresources/passages/methods/create_many/index.md)
-
-  - [Delete](/api/resources/archives/subresources/passages/methods/delete/index.md)
-
-## [Folders](/api/resources/folders/index.md)
-
-- [Retrieve](/api/resources/folders/methods/retrieve/index.md)
-
-- [Update](/api/resources/folders/methods/update/index.md)
-
-- [Delete](/api/resources/folders/methods/delete/index.md)
-
-- [List](/api/resources/folders/methods/list/index.md)
-
-- [Create](/api/resources/folders/methods/create/index.md)
-
-- [Files](/api/resources/folders/subresources/files/index.md)
-
-  - [Upload](/api/resources/folders/subresources/files/methods/upload/index.md)
-
-  - [List](/api/resources/folders/subresources/files/methods/list/index.md)
-
-  - [Retrieve](/api/resources/folders/subresources/files/methods/retrieve/index.md)
-
-  - [Delete](/api/resources/folders/subresources/files/methods/delete/index.md)
-
-- [Agents](/api/resources/folders/subresources/agents/index.md)
-
-  - [List](/api/resources/folders/subresources/agents/methods/list/index.md)
 
 ## [Models](/api/resources/models/index.md)
 
@@ -248,10 +162,6 @@ applies_to:
 
   - [List](/api/resources/runs/subresources/steps/methods/list/index.md)
 
-- [Trace](/api/resources/runs/subresources/trace/index.md)
-
-  - [Retrieve](/api/resources/runs/subresources/trace/methods/retrieve/index.md)
-
 ## [Steps](/api/resources/steps/index.md)
 
 - [List](/api/resources/steps/methods/list/index.md)
@@ -301,10 +211,6 @@ applies_to:
 - [Retrieve](/api/resources/messages/methods/retrieve/index.md)
 
 - [Search](/api/resources/messages/methods/search/index.md)
-
-## [Passages](/api/resources/passages/index.md)
-
-- [Search](/api/resources/passages/methods/search/index.md)
 
 ## [Conversations](/api/resources/conversations/index.md)
 

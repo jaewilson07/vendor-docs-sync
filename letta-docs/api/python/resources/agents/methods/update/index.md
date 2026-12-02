@@ -2628,7 +2628,7 @@ Update an existing agent.
 
       The timestamp when the source was last updated.
 
-    - `vector_db_provider: Optional[VectorDBProvider]`
+    - `vector_db_provider: Optional[Literal["native", "tpuf", "pinecone"]]`
 
       The vector database provider used for this source's passages
 
