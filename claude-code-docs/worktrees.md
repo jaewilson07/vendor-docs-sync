@@ -111,7 +111,7 @@ While a session is isolated in a worktree, Claude Code blocks the tool calls the
 
 The same enforcement covers every subagent Claude spawns from the isolated session. It applies whether the session is interactive or started in the [background](https://code.claude.com/docs/en/agent-view.md#how-file-edits-are-isolated). [Subagents that run in their own worktree](#isolate-subagents-with-worktrees) carry the same checks.
 
-Claude Code applies four checks:
+Claude Code applies these checks:
 
 * **File edits**: Claude Code blocks an `Edit`, `Write`, or `NotebookEdit` that targets a path in the main checkout. To change a file in the main checkout, edit it yourself or start an interactive session there.
 * **Command working directory**: Claude Code blocks a Bash, PowerShell, or Monitor command whose working directory resolves to the main checkout, or whose working directory it can't verify stays outside it.
@@ -159,7 +159,6 @@ When you [background](https://code.claude.com/docs/en/agent-view.md#send-the-ses
 * The worktree still holds work: changed or untracked files, or unpushed commits. Your gitignored files don't count, so copy out any you need.
 * A checked-out submodule in the worktree holds changed or untracked files, or Claude Code can't inspect the worktree's submodules. This check requires Claude Code v2.1.274 or later.
 * One of the [git config errors that block worktree creation](#git-lfs-content-is-missing-from-a-worktree-claude-code-created) applies.
-* The worktree belongs to a `--worktree` session you haven't backgrounded, whatever its age.
 * You created the worktree with `git worktree add` outside `.claude/worktrees/`.
 
 #### Worktree locks and manual removal
@@ -359,7 +358,7 @@ Claude Code skips the repository's own filter drivers when it creates a worktree
 
 To get the real files, run `git lfs pull` inside the worktree.
 
-If worktree creation fails with one of these errors, match the error to its fix:
+Worktree creation can fail with these errors, each with its own fix:
 
 * **`Could not read the repository git config to neutralize filter drivers`**: Claude Code couldn't read the repository's `.git/config`, for example because of its permissions. Fix that and retry.
 * **`The repository git config defines a filter driver whose name cannot be neutralized (contains "=" or a newline)`**: rename or remove that filter driver in `.git/config` and retry.
