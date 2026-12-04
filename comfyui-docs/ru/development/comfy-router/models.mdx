@@ -2,14 +2,14 @@
 title: "Модели Comfy Router"
 sidebarTitle: "Все модели"
 description: "Все модели Comfy Router по провайдерам с указанием модальностей входа и выхода."
-translationSourceHash: 2edcea2a
+translationSourceHash: 31c310c0
 translationFrom: development/comfy-router/models.mdx
 translationBlockHashes:
   "_intro": 2584e428
-  "Find by output": 0b5cfed8
+  "Find by output": da54b05e
   "Anthropic": 1fbf7a84
   "Beeble": b52ea340
-  "Black Forest Labs": 2934e3eb
+  "Black Forest Labs": db49ceb8
   "Bria": 2a3723ab
   "BytePlus": 0ae5889b
   "Byteplusomnihuman": abaa8d61
@@ -17,15 +17,15 @@ translationBlockHashes:
   "Elevenlabs": dd7a7af8
   "fal": 63e65674
   "Freepik": 39840063
-  "Gemini Interactions": 38163caf
+  "Gemini Interactions": 4b8fa1e5
   "Google": bee6bc48
   "HeyGen": 76fe1a0d
   "Higgsfield": 0ce2b918
   "Ideogram": 29ebe4aa
   "Kelly": f4313cc6
-  "Kling": 789bd9ba
+  "Kling": aa474eb3
   "Krea": 16b83e5e
-  "LTX": 413dd527
+  "LTX": c17e68df
   "Luma 2": 585eb637
   "Meshy": cc7c69f5
   "MiniMax": 63f02c44
@@ -52,6 +52,8 @@ translationBlockHashes:
   "xAI": 38a131b8
 ---
 
+
+
 {/* СГЕНЕРИРОВАННЫЙ ФАЙЛ. Сгенерирован из каталога Router с помощью `pnpm code-pages:gen`. */}
 
 Каждая модель ниже обслуживается одним и тем же маршрутом `POST /v2/models/{provider}/{model}` с собственным JSON-телом модели. На каждой странице показан рабочий запрос на Python, TypeScript и cURL. Сведения об обнаружении, схемах, ошибках, повторных попытках и выставлении счетов см. в разделе [Использование API Comfy Router](/ru/development/comfy-router/api).
@@ -61,7 +63,7 @@ translationBlockHashes:
 ## Поиск по выходу
 
 <AccordionGroup>
-<Accordion title="Видео (100)">
+<Accordion title="Видео (101)">
 
 - [SwitchX](/ru/development/comfy-router/models/beeble/switchx/code): `beeble/switchx`
 - [FLUX 3 Video](/ru/development/comfy-router/models/black-forest-labs/flux-3-video/code): `bfl/flux-3-video`
@@ -105,6 +107,7 @@ translationBlockHashes:
 - [LTX 2.5 Fast](/ru/development/comfy-router/models/ltx/ltx-2-5-fast/code): `ltx/ltx-2-5-fast`
 - [LTX 2.5 Pro](/ru/development/comfy-router/models/ltx/ltx-2-5-pro/code): `ltx/ltx-2-5-pro`
 - [LTX Video Alpha Gen](/ru/development/comfy-router/models/ltx/ltx-video-alpha-gen/code): `ltx/ltx-video-alpha-gen`
+- [LTX Video Compositing](/ru/development/comfy-router/models/ltx/ltx-video-compositing/code): `ltx/ltx-video-compositing`
 - [LTX Video To Video Hdr](/ru/development/comfy-router/models/ltx/ltx-video-to-video-hdr/code): `ltx/ltx-video-to-video-hdr`
 - [LTX Video To Video Reframe](/ru/development/comfy-router/models/ltx/ltx-video-to-video-reframe/code): `ltx/ltx-video-to-video-reframe`
 - [LTX Video Upscale](/ru/development/comfy-router/models/ltx/ltx-video-upscale/code): `ltx/ltx-video-upscale`
@@ -165,7 +168,7 @@ translationBlockHashes:
 - [Grok Imagine Video](/ru/development/comfy-router/models/xai/grok-imagine-video/code): `xai/grok-imagine-video`
 
 </Accordion>
-<Accordion title="Изображение (132)">
+<Accordion title="Изображение (133)">
 
 - [SwitchX](/ru/development/comfy-router/models/beeble/switchx/code): `beeble/switchx`
 - [Erase V1](/ru/development/comfy-router/models/black-forest-labs/erase-v1/code): `bfl/erase-v1`
@@ -173,6 +176,7 @@ translationBlockHashes:
 - [FLUX.1 Kontext](/ru/development/comfy-router/models/black-forest-labs/flux-1-kontext/code): `bfl/flux-kontext-pro`
 - [FLUX 2 Max](/ru/development/comfy-router/models/black-forest-labs/flux-2-max/code): `bfl/flux-2-max`
 - [FLUX 2 Pro](/ru/development/comfy-router/models/black-forest-labs/flux-2-pro/code): `bfl/flux-2-pro`
+- [FLUX 3.1 Image](/ru/development/comfy-router/models/black-forest-labs/flux-3-1-image/code): `bfl/flux-3.1-image`
 - [FLUX 3 Image](/ru/development/comfy-router/models/black-forest-labs/flux-3-image/code): `bfl/flux-3-image`
 - [FLUX Pro 1.0 Expand](/ru/development/comfy-router/models/black-forest-labs/flux-pro-1-0-expand/code): `bfl/flux-pro-1.0-expand`
 - [FLUX Pro 1.0 Fill](/ru/development/comfy-router/models/black-forest-labs/flux-pro-1-0-fill/code): `bfl/flux-pro-1.0-fill`
@@ -211,7 +215,7 @@ translationBlockHashes:
 - [ИИ-улучшение кожи (Faithful)](/ru/development/comfy-router/models/freepik/ai-skin-enhancer-faithful/code): `freepik/ai-skin-enhancer-faithful`
 - [ИИ-улучшение кожи (Flexible)](/ru/development/comfy-router/models/freepik/ai-skin-enhancer-flexible/code): `freepik/ai-skin-enhancer-flexible`
 - [Gemini Omni 1.1 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-1-flash/code): `gemini-interactions/gemini-omni-1.1-flash`
-- [Gemini Omni Flash (предпросмотр)](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-flash-preview/code): `gemini-interactions/gemini-omni-flash-preview`
+- [Gemini Omni Flash Preview](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-flash-preview/code): `gemini-interactions/gemini-omni-flash-preview`
 - [Gemini 2.5 Flash Image](/ru/development/comfy-router/models/google/gemini-2-5-flash-image/code): `vertexai/gemini-2.5-flash-image`
 - [Gemini Nano Banana 2.1](/ru/development/comfy-router/models/google/gemini-nano-banana-2-1/code): `vertexai/gemini-nano-banana-2.1`
 - [Nano Banana 2 Lite](/ru/development/comfy-router/models/google/nano-banana-2-lite/code): `vertexai/gemini-3.1-flash-lite-image`
@@ -301,7 +305,7 @@ translationBlockHashes:
 - [Grok Imagine Image](/ru/development/comfy-router/models/xai/grok-imagine-image/code): `xai/grok-imagine-image`
 
 </Accordion>
-<Accordion title="Аудио (60)">
+<Accordion title="Аудио (62)">
 
 - [FLUX 3 Video](/ru/development/comfy-router/models/black-forest-labs/flux-3-video/code): `bfl/flux-3-video`
 - [Dreamina Seedance 2.0 260128](/ru/development/comfy-router/models/byteplus/dreamina-seedance-2-0-260128/code): `byteplus/dreamina-seedance-2-0-260128`
@@ -324,6 +328,7 @@ translationBlockHashes:
 - [H3 Max](/ru/development/comfy-router/models/fal/h3-max/code): `fal/h3-max`
 - [Gemini Omni 1.1 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-1-flash/code): `gemini-interactions/gemini-omni-1.1-flash`
 - [Gemini Omni Flash Preview](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-flash-preview/code): `gemini-interactions/gemini-omni-flash-preview`
+- [Lyria 3.5](/ru/development/comfy-router/models/gemini-interactions/lyria-3-5/code): `gemini-interactions/lyria-3.5`
 - [Starfish](/ru/development/comfy-router/models/heygen/starfish/code): `heygen/starfish`
 - [Higgsfield Kling 3.4k](/ru/development/comfy-router/models/higgsfield/higgsfield-kling-3-4k/code): `higgsfield/higgsfield-kling-3-4k`
 - [Higgsfield Kling 3 Pro](/ru/development/comfy-router/models/higgsfield/higgsfield-kling-3-pro/code): `higgsfield/higgsfield-kling-3-pro`
@@ -332,6 +337,7 @@ translationBlockHashes:
 - [Kelly Seedance 2.5](/ru/development/comfy-router/models/kelly/kelly-seedance-2-5/code): `kelly/kelly-seedance-2.5`
 - [LTX 2.5 Fast](/ru/development/comfy-router/models/ltx/ltx-2-5-fast/code): `ltx/ltx-2-5-fast`
 - [LTX 2.5 Pro](/ru/development/comfy-router/models/ltx/ltx-2-5-pro/code): `ltx/ltx-2-5-pro`
+- [LTX Video Compositing](/ru/development/comfy-router/models/ltx/ltx-video-compositing/code): `ltx/ltx-video-compositing`
 - [LTX Video Upscale](/ru/development/comfy-router/models/ltx/ltx-video-upscale/code): `ltx/ltx-video-upscale`
 - [MiniMax H3](/ru/development/comfy-router/models/minimax/minimax-h3/code): `minimax/minimax-h3`
 - [Pika H3 Flex Image To Video](/ru/development/comfy-router/models/pika/pika-h3-flex-image-to-video/code): `pika/pika-h3-flex-image-to-video`
@@ -401,7 +407,7 @@ translationBlockHashes:
 - [Text To Motion](/ru/development/comfy-router/models/viggle/text-to-motion/code): `viggle/text-to-motion`
 
 </Accordion>
-<Accordion title="Текст (53)">
+<Accordion title="Текст (54)">
 
 - [Claude Fable 5.1](/ru/development/comfy-router/models/anthropic/claude-fable-5-1/code): `anthropic/claude-fable-5-1`
 - [Claude Fable 5.2](/ru/development/comfy-router/models/anthropic/claude-fable-5-2/code): `anthropic/claude-fable-5-2`
@@ -421,6 +427,7 @@ translationBlockHashes:
 - [Gemini Omni 1.1 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-1-flash/code): `gemini-interactions/gemini-omni-1.1-flash`
 - [Gemini Omni 1.2 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-2-flash/code): `gemini-interactions/gemini-omni-1.2-flash`
 - [Gemini Omni Flash Preview](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-flash-preview/code): `gemini-interactions/gemini-omni-flash-preview`
+- [Lyria 3.5](/ru/development/comfy-router/models/gemini-interactions/lyria-3-5/code): `gemini-interactions/lyria-3.5`
 - [Gemini 2.5 Flash Image](/ru/development/comfy-router/models/google/gemini-2-5-flash-image/code): `vertexai/gemini-2.5-flash-image`
 - [Gemini 3.1 Flash Lite](/ru/development/comfy-router/models/google/gemini-3-1-flash-lite/code): `vertexai/gemini-3.1-flash-lite`
 - [Gemini 3.7 Flash](/ru/development/comfy-router/models/google/gemini-3-7-flash/code): `vertexai/gemini-3.7-flash`
@@ -492,6 +499,7 @@ translationBlockHashes:
 | [FLUX.1 Kontext](/ru/development/comfy-router/models/black-forest-labs/flux-1-kontext/code) | `bfl/flux-kontext-pro` | Изображение, Текст | Изображение |
 | [FLUX 2 Max](/ru/development/comfy-router/models/black-forest-labs/flux-2-max/code) | `bfl/flux-2-max` | Текст, Изображение | Изображение |
 | [FLUX 2 Pro](/ru/development/comfy-router/models/black-forest-labs/flux-2-pro/code) | `bfl/flux-2-pro` | Текст, Изображение | Изображение |
+| [FLUX 3.1 Image](/ru/development/comfy-router/models/black-forest-labs/flux-3-1-image/code) | `bfl/flux-3.1-image` | Текст, Изображение | Изображение |
 | [FLUX 3 Image](/ru/development/comfy-router/models/black-forest-labs/flux-3-image/code) | `bfl/flux-3-image` | Текст, Изображение | Изображение |
 | [FLUX 3 Video](/ru/development/comfy-router/models/black-forest-labs/flux-3-video/code) | `bfl/flux-3-video` | Текст, Изображение | Видео + Аудио |
 | [FLUX Pro 1.0 Expand](/ru/development/comfy-router/models/black-forest-labs/flux-pro-1-0-expand/code) | `bfl/flux-pro-1.0-expand` | Изображение, Текст | Изображение |
@@ -598,13 +606,14 @@ translationBlockHashes:
 | [AI Skin Enhancer Faithful](/ru/development/comfy-router/models/freepik/ai-skin-enhancer-faithful/code) | `freepik/ai-skin-enhancer-faithful` | Изображение | Изображение |
 | [AI Skin Enhancer Flexible](/ru/development/comfy-router/models/freepik/ai-skin-enhancer-flexible/code) | `freepik/ai-skin-enhancer-flexible` | Изображение | Изображение |
 
-## Взаимодействия Gemini
+## Gemini Interactions
 
 | Модель | ID | Вход | Выход |
 | --- | --- | --- | --- |
 | [Gemini Omni 1.1 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-1-flash/code) | `gemini-interactions/gemini-omni-1.1-flash` | Текст, Изображение, Аудио, Видео | Текст + Изображение + Аудио |
 | [Gemini Omni 1.2 Flash](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-1-2-flash/code) | `gemini-interactions/gemini-omni-1.2-flash` | Текст, Изображение, Аудио, Видео | Текст + Видео |
 | [Gemini Omni Flash Preview](/ru/development/comfy-router/models/gemini-interactions/gemini-omni-flash-preview/code) | `gemini-interactions/gemini-omni-flash-preview` | Текст, Изображение, Аудио, Видео | Текст + Изображение + Аудио |
+| [Lyria 3.5](/ru/development/comfy-router/models/gemini-interactions/lyria-3-5/code) | `gemini-interactions/lyria-3.5` | Текст, Изображение | Аудио + Текст |
 
 ## Google
 
@@ -662,7 +671,7 @@ translationBlockHashes:
 | Модель | ID | Вход | Выход |
 | --- | --- | --- | --- |
 | [Kling 3.0 Turbo](/ru/development/comfy-router/models/kling/kling-3-0-turbo/code) | `kling/kling-3.0-turbo` | Текст | Видео |
-| [Kling 4.0 Flash](/ru/development/comfy-router/models/kling/kling-4-0-flash/code) | `kling/kling-4.0-flash` | Текст | Видео |
+| [Kling 4.0 Flash](/ru/development/comfy-router/models/kling/kling-4-0-flash/code) | `kling/kling-4.0-flash` | Текст, Изображение, Видео | Видео |
 | [Kling 4.0](/ru/development/comfy-router/models/kling/kling-4-0/code) | `kling/kling-4.0` | Текст, Изображение, Видео | Видео |
 | [Kling Image 4.0](/ru/development/comfy-router/models/kling/kling-image-4-0/code) | `kling/kling-image-4.0` | Текст, Изображение | Изображение |
 | [Kling Image O1](/ru/development/comfy-router/models/kling/kling-image-o1/code) | `kling/kling-image-o1` | Текст, Изображение | Изображение |
@@ -692,6 +701,7 @@ translationBlockHashes:
 | [LTX 2.5 Fast](/ru/development/comfy-router/models/ltx/ltx-2-5-fast/code) | `ltx/ltx-2-5-fast` | Текст | Видео + Аудио |
 | [LTX 2.5 Pro](/ru/development/comfy-router/models/ltx/ltx-2-5-pro/code) | `ltx/ltx-2-5-pro` | Текст | Видео + Аудио |
 | [LTX Video Alpha Gen](/ru/development/comfy-router/models/ltx/ltx-video-alpha-gen/code) | `ltx/ltx-video-alpha-gen` | Видео | Видео |
+| [LTX Video Compositing](/ru/development/comfy-router/models/ltx/ltx-video-compositing/code) | `ltx/ltx-video-compositing` | Видео, Текст | Видео + Аудио |
 | [LTX Video To Video Hdr](/ru/development/comfy-router/models/ltx/ltx-video-to-video-hdr/code) | `ltx/ltx-video-to-video-hdr` | Видео | Видео |
 | [LTX Video To Video Reframe](/ru/development/comfy-router/models/ltx/ltx-video-to-video-reframe/code) | `ltx/ltx-video-to-video-reframe` | Видео | Видео |
 | [LTX Video Upscale](/ru/development/comfy-router/models/ltx/ltx-video-upscale/code) | `ltx/ltx-video-upscale` | Видео | Видео + Аудио |
