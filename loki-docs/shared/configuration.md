@@ -4508,7 +4508,8 @@ discover_generic_fields:
 [max_query_series: <int> | default = 500]
 
 # Experimental: Limit the maximum number of intermediate series that a query may
-# hold while it evaluates a metric query. 0 to disable. Not enforced yet.
+# hold while it evaluates a metric query. 0 to disable. Otherwise a query is
+# never limited below -querier.max-query-series.
 # CLI flag: -querier.max-query-intermediate-series
 [max_query_intermediate_series: <int> | default = 0]
 
@@ -5881,6 +5882,12 @@ engine:
   # histograms without it.
   # CLI flag: -querier.engine.enable-histograms
   [enable_histograms: <boolean> | default = false]
+
+  # Experimental: Comma-separated counts of intermediate series. A query logs a
+  # line the first time the series its range iterators hold reach each count.
+  # Set empty to turn off.
+  # CLI flag: -querier.engine.intermediate-series-breadcrumbs
+  [intermediate_series_breadcrumbs: <string> | default = "10000,50000,100000,500000"]
 
 # The maximum number of queries that can be simultaneously processed by the
 # querier.
@@ -7279,6 +7286,11 @@ tsdb_shipper:
     # and all candidate instances for other requests. 0 disables retries.
     # CLI flag: -tsdb.shipper.index-gateway-client.max-retries
     [max_retries: <int> | default = -1]
+
+  # Experimental. Maximum workers per chunk-ref scan in stream mode. Set to 1
+  # for serial scans.
+  # CLI flag: -tsdb.shipper.streaming-index-series-read-workers
+  [streaming_index_series_read_workers: <int> | default = 1]
 
   # Experimental. Caches expanded postings for downloaded per-tenant TSDB index
   # files.
