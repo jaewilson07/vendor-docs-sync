@@ -608,6 +608,7 @@ Configuration object for the `query()` function.
 | `sessionStore` | [`SessionStore`](https://code.claude.com/docs/en/agent-sdk/session-storage#the-sessionstore-interface) | `undefined` | Mirror session transcripts to an external backend so another host can resume them. See [Persist sessions to external storage](https://code.claude.com/docs/en/agent-sdk/session-storage.md) |
 | `sessionStoreFlush` | `'batched' \| 'eager'` | `'batched'` | *Alpha.* Flush mode for `sessionStore`. Ignored when `sessionStore` is not set |
 | `settings` | `string \| Settings` | `undefined` | Inline [settings](https://code.claude.com/docs/en/settings.md) object, a settings file path, or an inline JSON string. Populates the flag-settings layer in the [precedence order](https://code.claude.com/docs/en/settings.md#settings-precedence). Change at runtime with [`applyFlagSettings()`](#applyflagsettings) |
+| `settingsDelivery` | `'argv' \| 'initialize'` | `'argv'` | How the inline `settings` and `sandbox` options reach Claude Code. The `'argv'` value passes them as a command-line argument, and `'initialize'` sends them over stdin. Requires Agent SDK v0.3.345 or later. The `'initialize'` value also requires Claude Code v2.1.327 or later |
 | `settingSources` | [`SettingSource`](#settingsource)`[]` | CLI defaults (all sources) | Control which filesystem settings to load. Pass `[]` to disable user, project, and local settings. [Endpoint-managed policy](https://code.claude.com/docs/en/managed-settings.md#delivery-mechanisms) loads regardless; server-managed settings are fetched when the session authenticates with an organization credential on an [eligible configuration](https://code.claude.com/docs/en/server-managed-settings.md#platform-availability). See [Use Claude Code features](https://code.claude.com/docs/en/agent-sdk/claude-code-features.md#what-settingsources-does-not-control) |
 | `skills` | `string[] \| 'all'` | `undefined` | Limits the main agent's skills. Pass `'all'` to enable every discovered skill, or a list of skill names. Pass exact names only. On Agent SDK v0.3.221 or later, the SDK rejects malformed and wildcard-form names with an error before starting the Claude Code process. If you also pass `tools`, include `'Skill'` in that list. See [Skills](https://code.claude.com/docs/en/agent-sdk/skills.md) |
 | `spawnClaudeCodeProcess` | `(options: SpawnOptions) => SpawnedProcess` | `undefined` | Custom function to spawn the Claude Code process. Use to run Claude Code in VMs, containers, or remote environments |
@@ -2761,6 +2762,8 @@ type BaseHookInput = {
   prompt_id?: string;
   permission_mode?: string;
   effort?: { level: string };
+  model?: string;
+  context_window?: { context_window_size: number };
   agent_id?: string;
   agent_type?: string;
 };
@@ -4374,6 +4377,8 @@ type MonitorOutput = {
   timeoutMs: number;
   persistent?: boolean;
   keptInSandboxByCheck?: boolean;
+  /** True when the monitor stops at the calling subagent's final response. */
+  endsWithFinalResponse?: true;
 };
 ```
 
@@ -4428,6 +4433,8 @@ type FileReadOutput =
         totalLines: number;
         /** True when a whole-file read was auto-paginated because it exceeded the token cap (the content is a partial first page). */
         truncatedByTokenCap?: boolean;
+        /** Why the Edit tool would refuse the file. */
+        notText?: "utf16be" | "utf32le" | "not_utf8" | "nul" | "utf16le_odd_length";
       };
     }
   | {
@@ -4449,6 +4456,8 @@ type FileReadOutput =
       file: {
         filePath: string;
         cells: unknown[];
+        /** Set when cells holds only some of a notebook too large to read whole. */
+        part?: { firstCell: number; totalCells: number };
       };
     }
   | {
@@ -6255,7 +6264,7 @@ type SandboxSettings = {
 | `filesystem` | [`SandboxFilesystemConfig`](#sandboxfilesystemconfig) | `undefined` | Filesystem-specific sandbox configuration for read/write restrictions |
 | `ignoreViolations` | `Record<string, string[]>` | `undefined` | Violations to leave out of the sandbox's violation report. Each key matches part of a command, or `*` for every command, and each value lists text to match in a violation line: `{ "*": ['/etc/hosts'] }` hides violations that mention `/etc/hosts`. See [`sandbox.ignoreViolations`](https://code.claude.com/docs/en/settings-reference#sandbox-ignoreviolations) |
 | `enableWeakerNestedSandbox` | `boolean` | `false` | Enable a weaker nested sandbox for compatibility |
-| `allowNestedUserNamespaces` | `boolean` | `false` | Let sandboxed commands on Linux and WSL2 create user namespaces. Before you set it to `true`, read [`sandbox.allowNestedUserNamespaces`](https://code.claude.com/docs/en/settings-reference#sandbox-allownestedusernamespaces), which covers the tools that need it and the security boundary you turn off. Requires Claude Code v2.1.305 or later |
+| `allowNestedUserNamespaces` | `boolean` | `false` | Let sandboxed commands on Linux and WSL2 create user namespaces. Before you set it to `true`, read [`sandbox.allowNestedUserNamespaces`](https://code.claude.com/docs/en/settings-reference#sandbox-allownestedusernamespaces), which covers the tools that need it and how it loosens Bash sandboxing. Requires Claude Code v2.1.305 or later |
 | `ripgrep` | `{ command: string; args?: string[] }` | `undefined` | Custom ripgrep binary configuration for sandbox environments |
 
 > [!NOTE]
@@ -6315,9 +6324,9 @@ type SandboxNetworkConfig = {
 
 | Property | Type | Default | Description |
 | :- | :- | :- | :- |
-| `allowedDomains` | `string[]` | `[]` | Domain names that sandboxed processes can access [without approval](https://code.claude.com/docs/en/sandboxing.md#hosts-outside-your-allowed-domains) |
+| `allowedDomains` | `string[]` | `[]` | Domain names that sandboxed processes can access [without approval](https://code.claude.com/docs/en/sandbox-reference.md#hosts-outside-your-allowed-domains) |
 | `deniedDomains` | `string[]` | `[]` | Domain names that sandboxed processes cannot access. Takes precedence over `allowedDomains` |
-| `strictAllowlist` | `boolean` | `false` | Deny sandboxed commands access to hosts outside the [network allowlist](https://code.claude.com/docs/en/sandboxing.md#network-isolation) instead of prompting. Enforced for sandboxed commands only; in-process tools such as WebFetch aren't gated by it. Only honored from user, managed, or CLI `--settings` settings; project settings are ignored. Requires Claude Code v2.1.219 or later |
+| `strictAllowlist` | `boolean` | `false` | Deny sandboxed commands access to hosts outside the [network allowlist](https://code.claude.com/docs/en/sandbox-setup.md#network-isolation) instead of prompting. In-process tools such as WebFetch aren't gated by it. Only honored from user, managed, or CLI `--settings` settings; project settings are ignored. Requires Claude Code v2.1.219 or later |
 | `allowManagedDomainsOnly` | `boolean` | `false` | Managed-settings only. When set in [managed settings](https://code.claude.com/docs/en/managed-settings.md), only `allowedDomains` entries and `WebFetch(domain:...)` allow rules from managed settings are honored, and allow entries from user, project, or local settings are ignored. From the SDK, pass it through the [`managedSettings`](#options) option |
 | `allowLocalBinding` | `boolean` | `false` | On macOS, allow processes such as dev servers to listen on ports and connect to localhost |
 | `allowUnixSockets` | `string[]` | `[]` | macOS only: Unix socket paths that processes can access, such as the Docker socket |
@@ -6338,6 +6347,7 @@ type SandboxFilesystemConfig = {
   allowWrite?: string[];
   denyWrite?: string[];
   denyRead?: string[];
+  allowRead?: string[];
 };
 ```
 
@@ -6346,10 +6356,11 @@ type SandboxFilesystemConfig = {
 | `allowWrite` | `string[]` | `[]` | File path patterns to allow write access to |
 | `denyWrite` | `string[]` | `[]` | File path patterns to deny write access to. To block sandboxed writes to a file in the session's working directory, list its absolute path. |
 | `denyRead` | `string[]` | `[]` | File path patterns to deny read access to |
+| [`allowRead`](https://code.claude.com/docs/en/settings-reference#sandbox-filesystem-allowread) | `string[]` | `[]` | File path patterns to re-open for reading inside a `denyRead` path. If you set `denyRead` in the `sandbox` option, set `allowRead` in the same option |
 
 ### Permissions Fallback for Unsandboxed Commands
 
-When the `allowUnsandboxedCommands` option is enabled, the model can request to run commands outside the sandbox by setting `dangerouslyDisableSandbox: true` in the tool input. Claude Code [evaluates permissions](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) for these requests, and some skip your `canUseTool` handler. For example, Claude Code skips the handler when an [allow rule like `Bash(curl *)`](https://code.claude.com/docs/en/sandboxing#the-unsandboxed-retry-escape-hatch) approves the command.
+When the `allowUnsandboxedCommands` option is enabled, the model can request to run commands outside the sandbox by setting `dangerouslyDisableSandbox: true` in the tool input. Claude Code [evaluates permissions](https://code.claude.com/docs/en/agent-sdk/permissions.md#how-permissions-are-evaluated) for these requests, and some skip your `canUseTool` handler. For example, Claude Code skips the handler when an [allow rule like `Bash(curl *)`](https://code.claude.com/docs/en/sandbox-setup#the-unsandboxed-retry-escape-hatch) approves the command.
 
 Your `excludedCommands` entries instead take a call out of the sandbox with no model involvement; [`sandbox.excludedCommands`](https://code.claude.com/docs/en/settings-reference#sandbox-excludedcommands) covers when an entry applies.
 
