@@ -2,11 +2,11 @@
 title: "Comfy Router-Modelle"
 sidebarTitle: "Alle Modelle"
 description: "Alle über Comfy Router verfügbaren Modelle, nach Anbieter gruppiert, mit Eingabe- und Ausgabemodalität."
-translationSourceHash: 849f1379
+translationSourceHash: 045dfba4
 translationFrom: development/comfy-router/models.mdx
 translationBlockHashes:
-  "_intro": f7278cab
-  "Find by output": 899ec927
+  "_intro": 17044212
+  "Find by output": 98ef4e05
   "Anthropic": 1fbf7a84
   "Beeble": b52ea340
   "Black Forest Labs": 49248326
@@ -32,6 +32,7 @@ translationBlockHashes:
   "Meshy": 9ad74a00
   "Meta": 4af19400
   "MiniMax": 63f02c44
+  "Moss": 720a48d2
   "OpenAI": ad240991
   "Openrouter": fc763511
   "Pika": 6075dcb1
@@ -57,7 +58,7 @@ translationBlockHashes:
 
 {/* GENERIERTE DATEI. Generiert aus dem Router-Katalog durch `pnpm code-pages:gen`. */}
 
-Modelle auf dieser Seite insgesamt: 373. Nach Ausgabe: Video (111), Bild (147), Audio (75), 3D (58), Text (54). Modelle mit mehreren Ausgaben zählen insgesamt einmal und pro Ausgabe jeweils einmal.
+Modelle auf dieser Seite insgesamt: 375. Nach Ausgabe: Video (111), Bild (149), Audio (75), 3D (58), Text (54). Modelle mit mehreren Ausgaben zählen insgesamt einmal und pro Ausgabe jeweils einmal.
 
 Jedes Modell unten wird über dieselbe Route bedient, `POST /v2/models/{provider}/{model}`, mit dem eigenen JSON-Body des Modells. Jede Seite zeigt eine funktionierende Anfrage in Python, TypeScript und cURL. Zu Discovery, Schemas, Fehlern, Retries und Abrechnung siehe [Die Comfy Router API verwenden](/de/development/comfy-router/api).
 
@@ -181,7 +182,7 @@ Einige dieser Modelle können auch von einem Aggregator auf derselben Route und 
 - [Grok Imagine Video](/de/development/comfy-router/models/xai/grok-imagine-video/code): `xai/grok-imagine-video`
 
 </Accordion>
-<Accordion title="Bild (147)">
+<Accordion title="Bild (149)">
 
 - [SwitchX](/de/development/comfy-router/models/beeble/switchx/code): `beeble/switchx`
 - [Erase V1](/de/development/comfy-router/models/black-forest-labs/erase-v1/code): `bfl/erase-v1`
@@ -256,6 +257,8 @@ Einige dieser Modelle können auch von einem Aggregator auf derselben Route und 
 - [Muse Image 2.0](/de/development/comfy-router/models/meta/muse-image-2-0/code): `meta/muse-image-2.0`
 - [MiniMax H3 Image Highspeed](/de/development/comfy-router/models/minimax/minimax-h3-image-highspeed/code): `minimax/minimax-h3-image-highspeed`
 - [MiniMax H3 Image](/de/development/comfy-router/models/minimax/minimax-h3-image/code): `minimax/minimax-h3-image`
+- [Moss Image Base 1.0](/de/development/comfy-router/models/moss/moss-image-base-1-0/code): `moss/moss-image-base-1.0`
+- [Moss Image Sft 1.0](/de/development/comfy-router/models/moss/moss-image-sft-1-0/code): `moss/moss-image-sft-1.0`
 - [GPT Image 1.5](/de/development/comfy-router/models/openai/gpt-image-1-5/code): `openai/gpt-image-1.5`
 - [GPT Image 2.5 Flare](/de/development/comfy-router/models/openai/gpt-image-2-5-flare/code): `openai/gpt-image-2.5-flare`
 - [GPT Image 2.5 Sunburst](/de/development/comfy-router/models/openai/gpt-image-2-5-sunburst/code): `openai/gpt-image-2.5-sunburst`
@@ -853,6 +856,13 @@ Einige dieser Modelle können auch von einem Aggregator auf derselben Route und 
 | [MiniMax H3 Image Highspeed](/de/development/comfy-router/models/minimax/minimax-h3-image-highspeed/code) | `minimax/minimax-h3-image-highspeed` | Text, Bild | Bild |
 | [MiniMax H3 Image](/de/development/comfy-router/models/minimax/minimax-h3-image/code) | `minimax/minimax-h3-image` | Text, Bild | Bild |
 | [MiniMax H3](/de/development/comfy-router/models/minimax/minimax-h3/code) | `minimax/minimax-h3` | Text, Bild | Video + Audio |
+
+## Moss
+
+| Modell | ID | Eingabe | Ausgabe |
+| --- | --- | --- | --- |
+| [Moss Image Base 1.0](/de/development/comfy-router/models/moss/moss-image-base-1-0/code) | `moss/moss-image-base-1.0` | Text | Bild |
+| [Moss Image Sft 1.0](/de/development/comfy-router/models/moss/moss-image-sft-1-0/code) | `moss/moss-image-sft-1.0` | Text | Bild |
 
 ## OpenAI
 
