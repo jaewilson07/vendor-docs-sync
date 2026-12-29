@@ -25,8 +25,8 @@ Adding members to an organization requires Teams Pro, which includes everything 
 
 ## Plans
 
-- [Individual](#tab-panel-4)
-- [Teams / Enterprise](#tab-panel-5)
+- [Individual](#tab-panel-5)
+- [Teams / Enterprise](#tab-panel-6)
 
 ### Free
 
@@ -77,7 +77,7 @@ Custom
 - SAML/OIDC SSO
 - Dedicated support
 
-[Contact us ↗](https://forms.letta.com/request-demo)
+[Contact us ↗](https://www.letta.com/contact/)
 
 If you would like to configure managed per-seat pricing for your business, please [contact us](mailto:support@letta.com?subject=Letta%20Code%20Enterprise%20Pricing%20Inquiry).
 

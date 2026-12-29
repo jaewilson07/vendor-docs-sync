@@ -21,7 +21,7 @@ Python applications must use the [App Server WebSocket protocol](/self-hosting/a
 
 1. **Get an API key**
 
-   Create an API key from [chat.letta.com/preferences/api-keys](https://chat.letta.com/preferences/api-keys) and set it as an environment variable:
+   [Create an API key](https://chat.letta.com/preferences/api-keys) with [permission to create agents](/platform/api-keys/index.md). Set it in your environment.
 
    ```
    export LETTA_API_KEY='your-api-key-here'

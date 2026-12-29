@@ -6,6 +6,7 @@ applies_to:
     - cloud
     - local
   interfaces:
+    - web
     - cli
 ---
 
@@ -13,7 +14,11 @@ Secrets let your agent use sensitive values like API keys and tokens in shell co
 
 ## Managing secrets
 
-Use the `/secret` slash command to manage your agent’s secrets:
+For a cloud-hosted agent, open **Vault** in the [Letta web app](https://chat.letta.com). Select **Restrict to me** when adding a secret so only you and admins with permission to view all secrets can see the entry.
+
+Letta Cloud supplies a restricted secret only to a sandbox dedicated to your direct messages with the agent. Shared cloud sandboxes never receive it, even when you send the message.
+
+In the Letta Code CLI, use `/secret` to set, list, or remove secrets.
 
 ```
 > /secret set OPENAI_API_KEY sk-proj-abc123...

@@ -25,7 +25,7 @@ A remote environment is different from [App Server](/self-hosting/app-server/ind
 
 A remote environment is a running Letta Code process that connects a machine to your Letta account.
 
-1. You run `letta server` on a machine.
+1. You run the [Letta Desktop](/platform/letta-desktop#connect-your-computer/index.md) tray app or `letta server` on a machine.
 2. The machine opens an outbound WebSocket connection to Letta Cloud and appears as a selectable environment.
 3. You choose that environment from `chat.letta.com`.
 4. Tool calls execute on the selected machine, with the same human-in-the-loop approvals used by local agent sessions.
@@ -40,7 +40,10 @@ For quick browser or mobile sessions that do not need a specific machine, the de
 
 ## Quickstart
 
-- [CLI](#tab-panel-3)
+- [Letta Desktop](#tab-panel-3)
+- [CLI](#tab-panel-4)
+
+Download the tray app from [download.letta.com](https://download.letta.com), open it, and select **Log in to Letta**. See [Connect your computer](/platform/letta-desktop#connect-your-computer/index.md).
 
 1. Install the Letta Code CLI and log in:
 

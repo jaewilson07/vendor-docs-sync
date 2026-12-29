@@ -11,35 +11,34 @@ applies_to:
     - sdk
 ---
 
-Joining an organization does not give a collaborator access to every agent and conversation. Letta combines organization roles with sharing controls so teammates can collaborate without making all agent activity visible to the entire organization.
+Organization roles apply to members and their Personal API keys. [Service keys](/platform/api-keys/index.md) have their own permissions and agent access.
 
 ## Organization roles
 
-Each organization member has a role that grants a set of organization-wide permissions:
+- **Admins** manage the organization and its members and can access all agents and conversations.
+- **Editors** create and manage resources.
+- **Analysts** can read and send messages.
 
-- **Admin** members can manage the organization and its members. They can also access all agents and conversations in the organization.
-- **Editor** members can create and manage resources, but only see their own agents and conversations plus agents shared with the organization.
-- **Analyst** members have read and messaging access, subject to the same agent and conversation visibility rules.
-
-Invited collaborators join as Editors by default. An Admin can change a member’s role from the [organization members page](https://chat.letta.com/preferences/organization/members).
+Editors and Analysts can access their own agents and conversations and those shared with them. Invited members join as Editors by default. Admins can change roles on the [organization members page](https://chat.letta.com/preferences/organization/members).
 
 ## Agent access
 
-Agents are private to their creator by default. Other collaborators cannot discover or open the agent unless either:
+Open **Share agent** in the agent’s settings. Under **General access**, choose a default role for organization members or select **No access**. Under **People with access**, assign roles to individual members. Members keep the permissions from both roles.
 
-- The creator shares the agent with the organization.
-- Their role grants permission to manage all agents.
-
-To share an agent, open its settings, select **Share agent**, and change access from **Only me** to **Anyone in your organization**. Organization members can then discover the agent and chat with it. You can return the setting to **Only me** to remove that shared access.
+| Agent role                      | What teammates can do                                                                        |
+| ------------------------------- | -------------------------------------------------------------------------------------------- |
+| **Message only** (Analyst)      | Start their own conversations with the agent.                                                |
+| **Message and update** (Editor) | Also edit the agent and read all its conversations, including existing ones.                 |
+| **Admin**                       | Manage and delete the agent. Read and manage all its conversations and reply in any of them. |
 
 ## Conversation access
 
-Conversations are private to the collaborator who created them by default. Members without permission to manage all conversations can only list and open their own conversations, including when several collaborators use the same shared agent.
+Use **Share conversation** to grant **Read only** access to everyone in your organization or to individual teammates. Sharing a conversation doesn’t change agent access or let recipients reply.
 
-Sharing an agent lets teammates start their own conversations with it. It does not make your existing conversations visible to them. Organization Admins can access all conversations.
+**Message and update** (Editor) lets teammates read other people’s conversations on the agent. This role alone doesn’t let them reply.
+
+The conversation creator, the agent owner, and both agent and organization **Admins** can reply to messages, manage the conversation, and share it.
 
 ## Tool permissions
 
-Agent access and tool permissions are separate. Sharing an agent does not automatically allow every tool call on every connected computer. Each computer still applies its own approval rules when the agent uses local tools.
-
-See [Permissions](/configuration/permissions/index.md) for local permission modes, approval rules, and project settings. See [Secrets](/configuration/secrets/index.md) for managing credentials used by shell commands and tools.
+Each computer still applies its own [tool approval rules](/configuration/permissions/index.md). See [Secrets](/configuration/secrets/index.md) for credential access in shared sandboxes.

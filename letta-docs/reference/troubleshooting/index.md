@@ -58,14 +58,7 @@ See [Local setup](/self-hosting#my-prompts-are-still-going-to-a-remote-provider/
 
 ## Collect Desktop logs
 
-Use the Desktop debug panel when you report a Desktop problem:
-
-1. Press `Ctrl+J` on Windows or Linux. Press `Command+J` on macOS.
-2. Select **Logs**.
-3. Keep the panel open and reproduce the problem.
-4. Select **Download**.
-
-Attach the generated `letta-debug-logs-<timestamp>.log` file to the bug report. Review the file before you share it because it can contain sensitive local paths, command output, and error details.
+To report a Letta Desktop problem, select the Letta tray icon, then select **More options** > **View logs**. Attach the logs to the bug report. Review them before you share them because they can contain sensitive local paths, command output, and error details.
 
 ## Get help
 

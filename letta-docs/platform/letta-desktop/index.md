@@ -1,6 +1,7 @@
 ---
 title: Letta Desktop | Letta Docs
-description: Install chat.letta.com as a desktop app
+description: Install chat.letta.com as a desktop app and connect your computer
+  with the Letta Desktop tray app
 applies_to:
   backends:
     - cloud
@@ -11,9 +12,12 @@ applies_to:
     - cli
 ---
 
-Letta Desktop is [chat.letta.com](https://chat.letta.com) installed as a desktop app. It opens in its own window, with its own dock or taskbar icon, and launches like any other app. Under the hood, it is a progressive web app (PWA), so it stays up to date with the web app.
+Letta Desktop has two parts:
 
-## Install
+- **The desktop app**: [chat.letta.com](https://chat.letta.com) installed as a progressive web app (PWA). It opens in its own window with its own dock or taskbar icon and stays up to date with the web app.
+- **The tray app**: a menu bar or system tray app that [connects your computer](/platform/computers/byom/index.md) so agents can run tools on it.
+
+## Install the desktop app
 
 ### Chrome or Edge
 
@@ -35,9 +39,17 @@ Requires macOS Sonoma 14 or later.
 
 Firefox can install web apps only on Windows (Firefox 143 or later). On macOS or Linux, use Chrome, Edge, or Safari.
 
+## Connect your computer
+
+1. Download the tray app for macOS, Windows, or Linux from [download.letta.com](https://download.letta.com).
+2. Open it and select **Log in to Letta**.
+3. Select the computer in [chat.letta.com](https://chat.letta.com).
+
+The tray app keeps running after you close its window. It has no chat interface; chat from the desktop app or the web app.
+
 ## Keep using your local agents
 
-The previous Letta Code Desktop app was deprecated on October 12, 2026 and no longer runs. Your local agents still exist: Desktop and the [Letta Code CLI](/platform/cli/index.md) share `~/.letta/lc-local-backend` by default.
+The previous Letta Code Desktop chat interface was retired on October 12, 2026; the download now installs the tray app. Your local agents still exist: Desktop and the [Letta Code CLI](/platform/cli/index.md) share `~/.letta/lc-local-backend` by default.
 
 Install the CLI, then run `letta --backend local` and use `/agents` to pick an existing local agent. To resume it directly, run `letta --agent agent-local-<id>` with its full agent ID (also available in the `/agents` list).
 

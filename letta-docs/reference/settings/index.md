@@ -43,7 +43,7 @@ letta --backend cloud
 
 ### API key
 
-For headless scripts and automation, set an API key directly:
+For headless scripts and automation, set a [Letta Cloud API key](/platform/api-keys/index.md) in your environment.
 
 Terminal window
 

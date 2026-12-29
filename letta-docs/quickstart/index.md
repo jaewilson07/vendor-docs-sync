@@ -15,8 +15,8 @@ Choose the web app or CLI to get started. The web app runs agents in a cloud san
 
 ## Setup
 
-- [Web App](#tab-panel-6)
-- [CLI](#tab-panel-7)
+- [Web App](#tab-panel-7)
+- [CLI](#tab-panel-8)
 
 1. **Open the Letta web app and sign in**
 
