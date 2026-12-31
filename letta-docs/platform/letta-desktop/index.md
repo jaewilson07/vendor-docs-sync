@@ -1,5 +1,5 @@
 ---
-title: Letta Desktop | Letta Docs
+title: Letta Desktop | Letta Code Documentation
 description: Install chat.letta.com as a desktop app and connect your computer
   with the Letta Desktop tray app
 applies_to:

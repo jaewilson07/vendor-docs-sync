@@ -1,5 +1,5 @@
 ---
-title: Channels | Letta Docs
+title: Channels | Letta Code Documentation
 description: Connect external messaging platforms to your Letta agents
 applies_to:
   backends:

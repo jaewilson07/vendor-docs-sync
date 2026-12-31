@@ -1,5 +1,5 @@
 ---
-title: Deploying your agents | Letta Docs
+title: Deploying your agents | Letta Code Documentation
 description: Deployment patterns and client setup options for the Letta Agent SDK
 applies_to:
   backends:

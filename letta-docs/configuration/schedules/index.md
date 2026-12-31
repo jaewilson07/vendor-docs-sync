@@ -1,5 +1,5 @@
 ---
-title: Schedules | Letta Docs
+title: Schedules | Letta Code Documentation
 description: Schedule one-time or recurring prompts for Letta agents
 applies_to:
   backends:

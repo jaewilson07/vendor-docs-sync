@@ -1,5 +1,5 @@
 ---
-title: Slack | Letta Docs
+title: Slack | Letta Code Documentation
 description: Connect Slack to a Letta agent
 applies_to:
   backends:

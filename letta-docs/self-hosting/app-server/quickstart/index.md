@@ -1,5 +1,5 @@
 ---
-title: Quickstart | Letta Docs
+title: Quickstart | Letta Code Documentation
 description: Start the Letta App Server, connect over WebSocket, and submit input
 applies_to:
   backends:

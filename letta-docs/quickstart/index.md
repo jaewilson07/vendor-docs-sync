@@ -1,6 +1,6 @@
 ---
-title: Quickstart | Letta Docs
-description: Get started with the Letta web app or CLI
+title: Quickstart | Letta Code Documentation
+description: Get started with Letta Code in the terminal or on the web
 applies_to:
   backends:
     - cloud
@@ -11,73 +11,65 @@ applies_to:
     - cli
 ---
 
-Choose the web app or CLI to get started. The web app runs agents in a cloud sandbox with no local setup, while the CLI runs agents on your computer and can use your existing API keys and coding plans.
+Run Letta Code in your terminal to work with files on your computer, or use the web app to get started in a cloud sandbox.
 
 ## Setup
 
-- [Web App](#tab-panel-7)
-- [CLI](#tab-panel-8)
+- [CLI](#tab-panel-5)
+- [Web App](#tab-panel-6)
 
-1. **Open the Letta web app and sign in**
+1. **Install the Letta Code CLI**
 
-   Visit [chat.letta.com](https://chat.letta.com) from your browser or phone and sign in with your Letta account. If you don’t have one, you’ll be prompted to create a free account. You can also [install it as a desktop app](/platform/letta-desktop/index.md).
-
-2. **Select your agent and conversation**
-
-   Brand-new accounts start in Tutor, an onboarding agent. You can also create or switch agents and conversations from the sidebar.
-
-3. **Choose where your agent runs**
-
-   The web app uses a managed [cloud sandbox](/platform/computers/cloud-sandboxes/index.md) by default, so you can start without configuring a computer. To give your agent access to files and tools on your laptop, workstation, or cloud VM, [connect your own machine](/platform/computers/byom/index.md) and select it from the environment picker.
-
-4. **Send your first message**
-
-   You’re ready to chat! Try asking your agent to research a topic, create a file, or run `/init` to bootstrap its memory.
-
-5. **Connect your GitHub (optional)**
-
-   Sync your GitHub org to Letta on the [Integrations](https://chat.letta.com/preferences/integrations) page. By configuring your GitHub, agents in your Letta org running on cloud computers will be able to access your GitHub repos to do work.
-
-6. **Connect your Slack (optional)**
-
-   You can easily bring your Letta agents to Slack with Letta’s native Slack integration. Simply visit an agent that you want to connect to Slack on [chat.letta.com](https://chat.letta.com), then click the `Connections` tab to configure a Slack app for that agent.
-
-1) **Install the Letta Code CLI**
-
-   Run the following command to install the Letta Code CLI via your terminal (requires [Node.js](https://nodejs.org/en/download) version 22.19+):
+   Install [Node.js](https://nodejs.org/en/download) (latest LTS), then run this command in your terminal.
 
    ```
    npm install -g @letta-ai/letta-code
    ```
 
-   To launch the Letta Code CLI, run:
-
-   ```
-   letta
-   ```
-
-   If you’re running the Letta Code CLI interactively for the first time, a Tutor agent will be auto-created for you.
-
-2) **Connect to LLM providers**
-
-   Use `/connect` to connect external API keys, coding plans, and local inference servers.
-
-3) **Navigate to your project**
+2. **Start Letta Code in your project**
 
    ```
    cd your-project
    letta
    ```
 
+   On first launch, sign in to Letta Cloud or continue locally without an account.
+
+3. **Connect a model**
+
+   Use [`/connect`](/configuration/models#connecting-model-providers/index.md) to add an API key, a coding plan, or a local inference server. Choose a model with `/model`.
+
+4. **Send your first message**
+
+   Ask your agent to explore your codebase or run `/init` to initialize its memory.
+
+5. **Optional: sign in with Letta**
+
+   Run `/login` to access your [cloud agents](/platform/cloud-agents/index.md) across devices and in the [Letta web app](https://chat.letta.com). Letta Cloud stores their memory and conversations.
+
+1) **Open the Letta web app and sign in**
+
+   Visit [chat.letta.com](https://chat.letta.com) from your browser or phone and sign in with your Letta account. If you don’t have one, you’ll be prompted to create a free account. You can also [install it as a desktop app](/platform/letta-desktop/index.md).
+
+2) **Select your agent and conversation**
+
+   Brand-new accounts start in Tutor, an onboarding agent. You can also create or switch agents and conversations from the sidebar.
+
+3) **Choose where your agent runs**
+
+   The web app uses a managed [cloud sandbox](/platform/computers/cloud-sandboxes/index.md) by default, so you can start without configuring a computer. To give your agent access to files and tools on your laptop, workstation, or cloud VM, [connect your own machine](/platform/computers/byom/index.md) and select it from the environment picker.
+
 4) **Send your first message**
 
-   You’re ready to chat! Try asking your agent to explore your codebase or run `/init` to bootstrap its memory.
+   You’re ready to chat! Try asking your agent to research a topic, create a file, or run `/init` to bootstrap its memory.
 
-   Use `/new` to start a new conversation (or `letta --new`), `/resume` to swap conversations, `/agents` to swap agents, and `/model` to swap models. View the [CLI reference](/platform/cli/reference/index.md) to see the full list of CLI commands.
+5) **Connect your GitHub (optional)**
 
-5) **Optional: sign in with Letta**
+   Sync your GitHub org to Letta on the [Integrations](https://chat.letta.com/preferences/integrations) page. By configuring your GitHub, agents in your Letta org running on cloud computers will be able to access your GitHub repos to do work.
 
-   Run `/login` to back up your agents to the cloud and make them available from any device, including [chat.letta.com](https://chat.letta.com). If you continue without an account, your agents are stored only on local disk and may require manual backups.
+6) **Connect your Slack (optional)**
+
+   You can easily bring your Letta agents to Slack with Letta’s native Slack integration. Simply visit an agent that you want to connect to Slack on [chat.letta.com](https://chat.letta.com), then click the `Connections` tab to configure a Slack app for that agent.
 
 ## First steps
 
@@ -142,7 +134,7 @@ Your agent also has full access to all prior conversation data, which it can sea
 
 ## Essential commands
 
-You’ll likely want to use the following essential commands when using the Letta Code CLI:
+See the [CLI reference](/platform/cli/reference/index.md) for the full list of commands.
 
 | Command            | What it does                                   | Example                                  |
 | ------------------ | ---------------------------------------------- | ---------------------------------------- |

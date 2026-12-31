@@ -1,5 +1,5 @@
 ---
-title: Manage shared memory | Letta Docs
+title: Manage shared memory | Letta Code Documentation
 description: Create shared memory repositories and attach them to Cloud agents
   with the Agent SDK
 applies_to:

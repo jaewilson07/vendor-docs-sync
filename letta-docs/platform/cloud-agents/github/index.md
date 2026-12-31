@@ -1,5 +1,5 @@
 ---
-title: GitHub integration | Letta Docs
+title: GitHub integration | Letta Code Documentation
 description: Give your cloud agents access to your GitHub repositories
 applies_to:
   backends:

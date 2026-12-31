@@ -1,5 +1,5 @@
 ---
-title: Telegram | Letta Docs
+title: Telegram | Letta Code Documentation
 description: Connect Telegram to a Letta agent
 applies_to:
   backends:

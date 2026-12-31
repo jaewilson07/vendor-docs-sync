@@ -1,5 +1,5 @@
 ---
-title: Teleportation | Letta Docs
+title: Teleportation | Letta Code Documentation
 description: Move an active conversation from one computer to another
 applies_to:
   backends:

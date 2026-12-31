@@ -1,5 +1,5 @@
 ---
-title: Examples | Letta Docs
+title: Examples | Letta Code Documentation
 description: Complete example applications built on the Letta Agent SDK
 applies_to:
   backends:

@@ -1,5 +1,5 @@
 ---
-title: Use Letta Code with ACP | Letta Docs
+title: Use Letta Code with ACP | Letta Code Documentation
 description: Connect Letta Code to clients through the Agent Client Protocol
 applies_to:
   backends:

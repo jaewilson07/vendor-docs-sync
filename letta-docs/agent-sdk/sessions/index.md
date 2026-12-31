@@ -1,5 +1,5 @@
 ---
-title: Sessions, turns, and durability | Letta Docs
+title: Sessions, turns, and durability | Letta Code Documentation
 description: The agent, conversation, and session model, and what the SDK
   guarantees across connections
 applies_to:

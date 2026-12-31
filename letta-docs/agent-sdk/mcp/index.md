@@ -1,5 +1,5 @@
 ---
-title: MCP and client tools | Letta Docs
+title: MCP and client tools | Letta Code Documentation
 description: Connect Letta Agent SDK sessions to stdio, HTTP, and SSE MCP servers
 applies_to:
   backends:

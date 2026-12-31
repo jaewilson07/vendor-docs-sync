@@ -1,6 +1,7 @@
 ---
-title: Letta Agent SDK quickstart | Letta Docs
-description: Learn the basics of the SDK
+title: Letta Agent SDK quickstart | Letta Code Documentation
+description: Create a Letta Code agent and stream its first response with
+  JavaScript or TypeScript
 applies_to:
   backends:
     - cloud

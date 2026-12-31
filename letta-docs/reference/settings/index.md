@@ -1,5 +1,5 @@
 ---
-title: Configuration | Letta Docs
+title: Configuration | Letta Code Documentation
 description: Configure Letta Code settings and preferences
 applies_to:
   backends:

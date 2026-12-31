@@ -1,5 +1,5 @@
 ---
-title: Signal | Letta Docs
+title: Signal | Letta Code Documentation
 description: Connect Signal to a Letta agent
 applies_to:
   backends:

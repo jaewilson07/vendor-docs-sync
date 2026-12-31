@@ -1,5 +1,5 @@
 ---
-title: Letta Agent SDK reference | Letta Docs
+title: Letta Agent SDK reference | Letta Code Documentation
 description: Client methods, session interface, and option types for the Letta Agent SDK
 applies_to:
   backends:

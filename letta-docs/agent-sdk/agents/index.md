@@ -1,5 +1,5 @@
 ---
-title: Creating agents | Letta Docs
+title: Creating agents | Letta Code Documentation
 description: Create agents with memory, configure skills and dreaming, and
   understand agent and conversation IDs
 applies_to:

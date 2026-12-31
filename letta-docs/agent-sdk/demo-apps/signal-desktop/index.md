@@ -1,5 +1,5 @@
 ---
-title: Add agents to an existing desktop app | Letta Docs
+title: Add agents to an existing desktop app | Letta Code Documentation
 description: Study a Letta Agent SDK integration inside the Signal Desktop application shell
 applies_to:
   backends:

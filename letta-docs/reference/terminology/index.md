@@ -1,5 +1,5 @@
 ---
-title: Terminology | Letta Docs
+title: Terminology | Letta Code Documentation
 description: Canonical names for Letta products, runtimes, and agents
 applies_to:
   backends:

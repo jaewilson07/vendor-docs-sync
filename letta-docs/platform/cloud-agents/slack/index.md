@@ -1,5 +1,5 @@
 ---
-title: Slack integration | Letta Docs
+title: Slack integration | Letta Code Documentation
 description: Bring your Letta agents to Slack with the native integration
 applies_to:
   backends:

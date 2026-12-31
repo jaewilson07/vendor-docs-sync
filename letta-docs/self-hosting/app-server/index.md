@@ -1,5 +1,5 @@
 ---
-title: Letta App Server | Letta Docs
+title: Letta App Server | Letta Code Documentation
 description: Run a Letta Code runtime for local and remote SDK sessions
 applies_to:
   backends:

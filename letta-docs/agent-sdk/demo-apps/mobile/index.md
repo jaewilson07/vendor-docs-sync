@@ -1,5 +1,5 @@
 ---
-title: Build a mobile agent app | Letta Docs
+title: Build a mobile agent app | Letta Code Documentation
 description: Run a complete Expo mobile client for Letta Cloud or your own App Server
 applies_to:
   backends:

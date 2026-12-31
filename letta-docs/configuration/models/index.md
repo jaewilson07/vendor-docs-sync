@@ -1,5 +1,5 @@
 ---
-title: Models | Letta Docs
+title: Models | Letta Code Documentation
 description: Configure models, providers, and reasoning settings in the Letta web app or CLI
 applies_to:
   backends:

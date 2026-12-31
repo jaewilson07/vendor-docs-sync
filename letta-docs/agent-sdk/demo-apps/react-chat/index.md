@@ -1,5 +1,5 @@
 ---
-title: Build a React chat UI | Letta Docs
+title: Build a React chat UI | Letta Code Documentation
 description: Build and customize a persistent React chat with the Letta Agent SDK
 applies_to:
   backends:

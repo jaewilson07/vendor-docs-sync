@@ -1,5 +1,5 @@
 ---
-title: Remote client API | Letta Docs
+title: Remote client API | Letta Code Documentation
 description: Low-level hosted transport for custom clients that control Letta
   Code remote environments.
 applies_to:

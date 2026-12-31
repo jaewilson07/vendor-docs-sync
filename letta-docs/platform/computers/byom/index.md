@@ -1,5 +1,5 @@
 ---
-title: Bring Your Own Machine (BYOM) | Letta Docs
+title: Bring Your Own Machine (BYOM) | Letta Code Documentation
 description: Make your computers available to Letta agents from the web app
 applies_to:
   backends:

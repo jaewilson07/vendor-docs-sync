@@ -1,5 +1,5 @@
 ---
-title: Integration patterns | Letta Docs
+title: Integration patterns | Letta Code Documentation
 description: Build robust Letta App Server controllers for custom UIs, teams,
   dashboards, and background orchestration
 applies_to:

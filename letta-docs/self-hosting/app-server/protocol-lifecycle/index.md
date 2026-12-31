@@ -1,5 +1,5 @@
 ---
-title: Protocol lifecycle | Letta Docs
+title: Protocol lifecycle | Letta Code Documentation
 description: Understand the Letta App Server WebSocket connection,
   runtime_start, input, sync, abort, and event handling
 applies_to:

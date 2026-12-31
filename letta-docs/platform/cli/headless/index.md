@@ -1,5 +1,5 @@
 ---
-title: Headless mode | Letta Docs
+title: Headless mode | Letta Code Documentation
 description: Run Letta Code non-interactively for scripting and automation
 applies_to:
   backends:

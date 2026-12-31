@@ -1,5 +1,5 @@
 ---
-title: Browser and React Native | Letta Docs
+title: Browser and React Native | Letta Code Documentation
 description: Use the Agent SDK in browser, Expo, and React Native applications
 applies_to:
   backends:

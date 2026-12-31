@@ -1,5 +1,5 @@
 ---
-title: Shared memory | Letta Docs
+title: Shared memory | Letta Code Documentation
 description: Share Git-backed files between cloud-hosted Letta agents
 applies_to:
   backends:

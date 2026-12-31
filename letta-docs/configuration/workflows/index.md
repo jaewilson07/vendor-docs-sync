@@ -1,5 +1,5 @@
 ---
-title: Dynamic Workflows | Letta Docs
+title: Dynamic Workflows | Letta Code Documentation
 description: Orchestrate many subagents from a script your agent writes
 applies_to:
   backends:

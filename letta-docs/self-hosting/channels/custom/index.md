@@ -1,5 +1,5 @@
 ---
-title: Custom channels | Letta Docs
+title: Custom channels | Letta Code Documentation
 description: Build a custom messaging channel for Letta agents
 applies_to:
   backends:

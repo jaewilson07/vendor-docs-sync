@@ -1,5 +1,5 @@
 ---
-title: Troubleshooting | Letta Docs
+title: Troubleshooting | Letta Code Documentation
 description: Diagnose common Letta web app and CLI setup, connection, and execution problems
 applies_to:
   backends:

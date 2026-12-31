@@ -1,5 +1,5 @@
 ---
-title: WhatsApp | Letta Docs
+title: WhatsApp | Letta Code Documentation
 description: Connect WhatsApp to a Letta agent
 applies_to:
   backends:

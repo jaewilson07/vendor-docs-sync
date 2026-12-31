@@ -1,5 +1,5 @@
 ---
-title: Memory | Letta Docs
+title: Memory | Letta Code Documentation
 description: How a Letta agent remembers — setting memory, what stays in
   context, and dreaming
 applies_to:

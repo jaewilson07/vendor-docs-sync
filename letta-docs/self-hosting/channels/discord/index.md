@@ -1,5 +1,5 @@
 ---
-title: Discord | Letta Docs
+title: Discord | Letta Code Documentation
 description: Connect Discord to a Letta agent
 applies_to:
   backends:

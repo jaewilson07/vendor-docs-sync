@@ -1,5 +1,5 @@
 ---
-title: Changelog | Letta Docs
+title: Changelog | Letta Code Documentation
 description: Release notes and version history for Letta Code
 applies_to:
   backends:

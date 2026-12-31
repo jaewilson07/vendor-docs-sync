@@ -1,7 +1,6 @@
 ---
-title: Letta Agent SDK overview | Letta Docs
-description: The SDK for stateful agents — create an agent once, then resume it
-  from anywhere
+title: Letta Agent SDK overview | Letta Code Documentation
+description: Build stateful agents into your app with the Letta Code harness
 applies_to:
   backends:
     - cloud
@@ -10,7 +9,7 @@ applies_to:
     - sdk
 ---
 
-The **Letta Agent SDK** is the SDK for [stateful agents](/concepts/stateful-agents/index.md): create an agent once, then resume it from anywhere. Each agent has its own identity and long-term memory, and keeps both across conversations, models, and the computers it runs on.
+The **Letta Agent SDK** lets you create a [stateful agent](/concepts/stateful-agents/index.md) once and resume it from anywhere. Each agent has its own identity and long-term memory, and keeps both across conversations, models, and the computers it runs on.
 
 That makes the agent — not the process, the session, or the machine — the durable object in your application. Most of the time you are reconnecting to an agent that already exists and already knows something, rather than creating a disposable one. Use the SDK to build multi-agent and multi-user applications, orchestrate agents dynamically, or put a custom interface on top of a Letta agent.
 

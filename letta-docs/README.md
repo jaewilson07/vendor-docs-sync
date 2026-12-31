@@ -1,4 +1,4 @@
-# Letta Docs Markdown Mirror
+# Letta Code Documentation Markdown Mirror
 
 This repository is an automatically generated, grep-ready Markdown mirror of
 [docs.letta.com](https://docs.letta.com).

@@ -1,5 +1,5 @@
 ---
-title: Stateful agents | Letta Docs
+title: Stateful agents | Letta Code Documentation
 description: Understand how a Letta agent preserves identity and state over time
 applies_to:
   backends:

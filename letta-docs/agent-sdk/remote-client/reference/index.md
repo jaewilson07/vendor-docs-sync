@@ -1,5 +1,5 @@
 ---
-title: Remote client API reference | Letta Docs
+title: Remote client API reference | Letta Code Documentation
 description: Hosted environment discovery, authentication, relay channels,
   runtime startup, and reliability.
 applies_to:

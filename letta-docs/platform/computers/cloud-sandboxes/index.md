@@ -1,5 +1,5 @@
 ---
-title: Cloud sandboxes | Letta Docs
+title: Cloud sandboxes | Letta Code Documentation
 description: Run a Letta agent in an isolated computer managed by Letta
 applies_to:
   backends:

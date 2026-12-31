@@ -1,5 +1,5 @@
 ---
-title: Slash commands | Letta Docs
+title: Slash commands | Letta Code Documentation
 description: Control Letta Code's behavior during an interactive session with slash commands
 applies_to:
   backends:

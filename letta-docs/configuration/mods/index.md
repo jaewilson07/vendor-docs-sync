@@ -1,5 +1,5 @@
 ---
-title: Mods | Letta Docs
+title: Mods | Letta Code Documentation
 description: Customize Letta Code with trusted local code
 applies_to:
   backends:

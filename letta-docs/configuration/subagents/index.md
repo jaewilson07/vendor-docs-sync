@@ -1,5 +1,5 @@
 ---
-title: Subagents | Letta Docs
+title: Subagents | Letta Code Documentation
 description: Specialized agents for task decomposition and parallel execution
 applies_to:
   backends:

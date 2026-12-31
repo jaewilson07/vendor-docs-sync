@@ -1,5 +1,5 @@
 ---
-title: MemFS | Letta Docs
+title: MemFS | Letta Code Documentation
 description: Understand the git-backed memory filesystem used by Letta agents
 applies_to:
   backends:

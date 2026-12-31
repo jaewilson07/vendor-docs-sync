@@ -1,5 +1,5 @@
 ---
-title: Self-hosting | Letta Docs
+title: Self-hosting | Letta Code Documentation
 description: Store agents locally or on infrastructure you control
 applies_to:
   backends:
@@ -20,8 +20,8 @@ If your agents live in Letta Cloud and only need a persistent machine for files 
 
 ## Setup
 
-- [App Server](#tab-panel-11)
-- [CLI](#tab-panel-12)
+- [App Server](#tab-panel-9)
+- [CLI](#tab-panel-10)
 
 1. **Install the Letta Code CLI**
 
@@ -120,8 +120,8 @@ The [Letta Agent SDK](/agent-sdk/index.md) supports two backends for self-hosted
 - **Local backend** (`backend: "local"`): The SDK starts [App Server](/self-hosting/app-server/index.md) automatically as a subprocess on the current machine. Agent state and the execution environment stay on the machine running your code. Use this for development or single-machine deployments—no separate server process to manage.
 - **Remote backend** (`backend: "remote"`): The SDK connects to an App Server you run as a separate service (`letta server --listen`). Agent state and the execution environment live on the App Server machine, so multiple clients can share the same agents and the server can run on different infrastructure than your application.
 
-* [Local backend](#tab-panel-9)
-* [Remote backend](#tab-panel-10)
+* [Local backend](#tab-panel-7)
+* [Remote backend](#tab-panel-8)
 
 ```
 import { LettaAgentClient } from "@letta-ai/letta-agent-sdk";

@@ -1,5 +1,5 @@
 ---
-title: Permissions | Letta Docs
+title: Permissions | Letta Code Documentation
 description: Control tool use with permission modes and interactive approvals
 applies_to:
   backends:

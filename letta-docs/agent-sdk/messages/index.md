@@ -1,5 +1,5 @@
 ---
-title: Sending messages | Letta Docs
+title: Sending messages | Letta Code Documentation
 description: Stream turns and process reasoning, assistant messages, tool calls, and results
 applies_to:
   backends:

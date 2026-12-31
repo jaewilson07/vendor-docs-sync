@@ -1,5 +1,5 @@
 ---
-title: Automatic reply relay | Letta Docs
+title: Automatic reply relay | Letta Code Documentation
 description: Send finalized assistant replies to a channel without MessageChannel calls
 applies_to:
   backends:

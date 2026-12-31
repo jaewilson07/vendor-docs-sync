@@ -1,6 +1,7 @@
 ---
-title: Letta Documentation | Letta Docs
-description: The platform for building stateful agents
+title: Letta Code Documentation
+description: Build stateful agents with Letta Code in the terminal, on the web,
+  or in your own app
 applies_to:
   backends:
     - cloud
@@ -12,19 +13,17 @@ applies_to:
     - sdk
 ---
 
-Letta agents learn from experience and improve with use. The Letta Code harness is fully [open source](https://github.com/letta-ai/letta-code) and builds on our lab’s [latest research](https://www.letta.com/research) in AI memory and continual learning.
+Letta Code is an [open source](https://github.com/letta-ai/letta-code) agent harness built on Letta’s [research](https://www.letta.com/research) in AI memory and continual learning. Agents remember what they learn across conversations.
 
-Use Letta Code to create coding agents, personal assistants, AI coworkers, and stateful agents embedded in your own applications.
+Create a coding assistant, a personal assistant, or an AI coworker. Embed agents in your app with the [Letta Agent SDK](/agent-sdk/index.md).
 
 [Get started with Letta Code →](/quickstart/index.md)
-
-![Letta](/images/letta-agent-chat.png)![Letta](/images/letta-agent-chat-dark.png)
 
 ## Getting started
 
 If you’re a developer building stateful agents into an application, start with the [Letta Agent SDK](/agent-sdk/quickstart/index.md).
 
-New to Letta? Follow the [quickstart](/quickstart/index.md) and chat with Tutor, or choose a path below.
+New to Letta Code? Follow the [quickstart](/quickstart/index.md) and chat with Tutor, or choose a path below.
 
 ### ”I want an AI coding assistant”
 
@@ -52,13 +51,13 @@ Start with the [Letta Agent SDK](/agent-sdk/quickstart/index.md), then choose be
 
 ### [Quickstart guide](/quickstart/index.md)
 
-[Start with the Letta web app or CLI.](/quickstart/index.md)
+[Start with the Letta web app or Letta Code CLI.](/quickstart/index.md)
 
 [Memory](/configuration/memory/index.md)
 
 ### [Memory system](/configuration/memory/index.md)
 
-[Learn how to setup and customize a Letta agent's memory system.](/configuration/memory/index.md)
+[Set up and customize your agent's memory.](/configuration/memory/index.md)
 
 [Skills](/configuration/skills/index.md)
 
@@ -74,6 +73,6 @@ Start with the [Letta Agent SDK](/agent-sdk/quickstart/index.md), then choose be
 
 [Stay updated with the latest news](https://x.com/Letta_AI)
 
-### [Star on GitHub](https://github.com/letta-ai/letta-code)
+### [Star Letta Code on GitHub](https://github.com/letta-ai/letta-code)
 
 [Source code and issue tracker](https://github.com/letta-ai/letta-code)

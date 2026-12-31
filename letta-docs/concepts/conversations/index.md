@@ -1,5 +1,5 @@
 ---
-title: Conversations | Letta Docs
+title: Conversations | Letta Code Documentation
 description: Work with one agent across independent message threads
 applies_to:
   backends:

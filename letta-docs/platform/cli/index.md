@@ -1,5 +1,5 @@
 ---
-title: Letta Code CLI | Letta Docs
+title: Letta Code CLI | Letta Code Documentation
 description: Run the Letta Code CLI from your terminal
 applies_to:
   backends:

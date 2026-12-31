@@ -1,5 +1,5 @@
 ---
-title: Memory & dreaming | Letta Docs
+title: Memory & dreaming | Letta Code Documentation
 description: Initialize, teach, and improve your agent's memory over time
 applies_to:
   backends:
@@ -49,7 +49,7 @@ For larger cleanups, ask the agent to reorganize its memory. The memory workflow
 
 ### Cloud memory storage
 
-The [Free plan](/pricing/index.md) includes **5 MiB per memory repository**; Pro includes **50 MiB per memory repository**. This counts the files in each branch or tag’s latest snapshot, not Git history. The allowance applies separately to each repository, including shared memory.
+The Free plan includes **5 MiB per memory repository**; Pro includes **50 MiB per memory repository**. This counts the files in each branch or tag’s latest snapshot, not Git history. The allowance applies separately to each repository, including shared memory.
 
 Keep durable knowledge in memory and store bulky datasets, archives, media, and project files elsewhere. You can ask your agent:
 

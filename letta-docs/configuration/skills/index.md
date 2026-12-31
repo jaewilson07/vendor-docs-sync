@@ -1,5 +1,5 @@
 ---
-title: Skills | Letta Docs
+title: Skills | Letta Code Documentation
 description: Create and use reusable skills to extend your agent's capabilities
 applies_to:
   backends:

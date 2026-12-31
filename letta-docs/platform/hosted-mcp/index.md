@@ -1,5 +1,5 @@
 ---
-title: Hosted Letta MCP server | Letta Docs
+title: Hosted Letta MCP server | Letta Code Documentation
 description: Let any MCP-capable agent create and message your stateful Letta agents
 applies_to:
   backends:

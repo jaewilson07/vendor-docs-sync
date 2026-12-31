@@ -1,5 +1,5 @@
 ---
-title: CLI reference | Letta Docs
+title: CLI reference | Letta Code Documentation
 description: Command-line options and flags for Letta Code
 applies_to:
   backends:

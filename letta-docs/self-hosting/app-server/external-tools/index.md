@@ -1,5 +1,5 @@
 ---
-title: External tools | Letta Docs
+title: External tools | Letta Code Documentation
 description: Register controller-owned tools in runtime_start and handle Letta
   App Server tool callbacks
 applies_to:

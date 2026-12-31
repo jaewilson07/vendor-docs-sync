@@ -1,5 +1,5 @@
 ---
-title: Frequently asked questions | Letta Docs
+title: Frequently asked questions | Letta Code Documentation
 description: Answers to common questions about Letta apps, the CLI, App Server,
   memory, tools, and troubleshooting
 applies_to:

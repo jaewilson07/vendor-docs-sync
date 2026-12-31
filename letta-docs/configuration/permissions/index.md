@@ -1,5 +1,5 @@
 ---
-title: Permissions | Letta Docs
+title: Permissions | Letta Code Documentation
 description: Control what tools your agent can use
 applies_to:
   backends:

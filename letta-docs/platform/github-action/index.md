@@ -1,5 +1,5 @@
 ---
-title: GitHub action | Letta Docs
+title: GitHub action | Letta Code Documentation
 description: Integrate Letta Code into your GitHub repository
 applies_to:
   backends:

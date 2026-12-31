@@ -1,5 +1,5 @@
 ---
-title: Secrets | Letta Docs
+title: Secrets | Letta Code Documentation
 description: Securely store API keys and tokens for your agent to use in shell commands
 applies_to:
   backends:

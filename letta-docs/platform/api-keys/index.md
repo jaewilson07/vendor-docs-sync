@@ -1,5 +1,5 @@
 ---
-title: API keys | Letta Docs
+title: API keys | Letta Code Documentation
 description: Set permissions and agent access for Letta Cloud API keys
 applies_to:
   backends:
@@ -30,7 +30,7 @@ Set `LETTA_API_KEY` for the [Agent SDK](/agent-sdk/quickstart/index.md) or [Lett
 
 ### Who can manage keys?
 
-Your [organization role](/teams/permissions/index.md) determines which keys you can manage.
+Your organization role determines which keys you can manage.
 
 - **Editors** can manage their own Personal keys.
 - **Admins** can manage all Personal and Service keys and view deleted keys.
